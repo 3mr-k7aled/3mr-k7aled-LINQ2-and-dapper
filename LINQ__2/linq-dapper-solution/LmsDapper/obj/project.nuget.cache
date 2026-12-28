@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qsh5q8fytXk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\de\\Desktop\\linq-dapper-solution\\LmsDapper\\LmsDapper.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\de\\.nuget\\packages\\closedxml\\0.105.1\\closedxml.0.105.1.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\closedxml.parser\\2.0.0\\closedxml.parser.2.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\documentformat.openxml\\3.1.1\\documentformat.openxml.3.1.1.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\documentformat.openxml.framework\\3.1.1\\documentformat.openxml.framework.3.1.1.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\excelnumberformat\\1.1.0\\excelnumberformat.1.1.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0\\microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.15\\microsoft.extensions.caching.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.caching.memory\\10.0.15\\microsoft.extensions.caching.memory.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.16\\microsoft.extensions.configuration.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.16\\microsoft.extensions.configuration.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.configuration.environmentvariables\\10.0.16\\microsoft.extensions.configuration.environmentvariables.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.16\\microsoft.extensions.configuration.fileextensions.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.16\\microsoft.extensions.configuration.json.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.16\\microsoft.extensions.fileproviders.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.16\\microsoft.extensions.fileproviders.physical.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.16\\microsoft.extensions.filesystemglobbing.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.options\\10.0.15\\microsoft.extensions.options.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.16\\microsoft.extensions.primitives.10.0.16.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\rbush.signed\\4.0.0\\rbush.signed.4.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\repodb\\1.17.2\\repodb.1.17.2.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\repodb.sqlserver\\1.17.3\\repodb.sqlserver.1.17.3.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\repodb.sqlserver.bulkoperations\\1.17.1\\repodb.sqlserver.bulkoperations.1.17.1.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\sixlabors.fonts\\1.0.0\\sixlabors.fonts.1.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.15\\system.configuration.configurationmanager.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.15\\system.diagnostics.eventlog.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.io.packaging\\8.0.1\\system.io.packaging.8.0.1.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.reflection.typeextensions\\4.7.0\\system.reflection.typeextensions.4.7.0.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.15\\system.security.cryptography.pkcs.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.15\\system.security.cryptography.protecteddata.10.0.15.nupkg.sha512",
+    "C:\\Users\\de\\.nuget\\packages\\system.threading.ratelimiting\\10.0.15\\system.threading.ratelimiting.10.0.15.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.15 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "C:\\Users\\de\\Desktop\\linq-dapper-solution\\LmsDapper\\LmsDapper.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\de\\Desktop\\linq-dapper-solution\\LmsDapper\\LmsDapper.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
